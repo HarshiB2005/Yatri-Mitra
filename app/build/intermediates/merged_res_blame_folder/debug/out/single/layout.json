@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\item_route.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\item_route.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\fragment_stats.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\fragment_stats.xml"
+    },
+    {
+        "merged": "com.yatrimitra.app-mergeDebugResources-59:/layout/fragment_profile.xml",
+        "source": "com.yatrimitra.app-main-62:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\fragment_history.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\fragment_history.xml"
+    },
+    {
+        "merged": "com.yatrimitra.app-mergeDebugResources-59:/layout/activity_register.xml",
+        "source": "com.yatrimitra.app-main-62:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\item_arrival.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\item_arrival.xml"
+    },
+    {
+        "merged": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-mergeDebugResources-59:\\layout\\item_stop.xml",
+        "source": "C:\\Users\\harsh\\.gradle\\daemon\\8.7\\com.yatrimitra.app-main-62:\\layout\\item_stop.xml"
+    }
+]

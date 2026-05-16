@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307737086520",
+    "project_id": "yatri-mitra-63c95",
+    "storage_bucket": "yatri-mitra-63c95.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307737086520:android:2be83d2144e1b25dcab4cd",
+        "android_client_info": {
+          "package_name": "com.yatrimitra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQE8fGVl0vWXMXplMEJl77QTd7qohpbM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

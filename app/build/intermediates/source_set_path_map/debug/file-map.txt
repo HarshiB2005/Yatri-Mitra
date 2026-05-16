@@ -1,0 +1,63 @@
+com.yatrimitra.app-transition-1.4.1-0 C:\Users\harsh\.gradle\caches\transforms-4\004e5d9edcc6479dd91826c5c9e31c8c\transformed\transition-1.4.1\res
+com.yatrimitra.app-activity-1.8.0-1 C:\Users\harsh\.gradle\caches\transforms-4\020cce485e14df626ab604a57ba6267a\transformed\activity-1.8.0\res
+com.yatrimitra.app-annotation-experimental-1.3.0-2 C:\Users\harsh\.gradle\caches\transforms-4\05b4f4c58d743c91790b28036fd3319e\transformed\annotation-experimental-1.3.0\res
+com.yatrimitra.app-cardview-1.0.0-3 C:\Users\harsh\.gradle\caches\transforms-4\0eea69b08a8429d69aed663b77d29467\transformed\cardview-1.0.0\res
+com.yatrimitra.app-firebase-common-20.4.3-4 C:\Users\harsh\.gradle\caches\transforms-4\151b70089703a86f942ac2ca73253db1\transformed\firebase-common-20.4.3\res
+com.yatrimitra.app-core-runtime-2.2.0-5 C:\Users\harsh\.gradle\caches\transforms-4\1699f8cbbf3b2b86059dc13e927223e0\transformed\core-runtime-2.2.0\res
+com.yatrimitra.app-navigation-ui-2.7.6-6 C:\Users\harsh\.gradle\caches\transforms-4\191643ddbd04390aa0b310f3f843e257\transformed\navigation-ui-2.7.6\res
+com.yatrimitra.app-room-runtime-2.6.1-7 C:\Users\harsh\.gradle\caches\transforms-4\1de4ee64177cca4034a696106de8c5f1\transformed\room-runtime-2.6.1\res
+com.yatrimitra.app-savedstate-ktx-1.2.1-8 C:\Users\harsh\.gradle\caches\transforms-4\23ddc4952b505eff90bcba573f2d1f7d\transformed\savedstate-ktx-1.2.1\res
+com.yatrimitra.app-savedstate-1.2.1-9 C:\Users\harsh\.gradle\caches\transforms-4\26ffadf48edd3e3f880c8387f143cdcc\transformed\savedstate-1.2.1\res
+com.yatrimitra.app-browser-1.4.0-10 C:\Users\harsh\.gradle\caches\transforms-4\2b61e6d1ef309de1c99a523efdc1015c\transformed\browser-1.4.0\res
+com.yatrimitra.app-core-ktx-1.12.0-11 C:\Users\harsh\.gradle\caches\transforms-4\325f2b66ed6c1d184a90aa479f489b24\transformed\core-ktx-1.12.0\res
+com.yatrimitra.app-navigation-runtime-ktx-2.7.6-12 C:\Users\harsh\.gradle\caches\transforms-4\355110c3945465fb867e262923cf4504\transformed\navigation-runtime-ktx-2.7.6\res
+com.yatrimitra.app-lifecycle-livedata-core-2.7.0-13 C:\Users\harsh\.gradle\caches\transforms-4\36f06a1090770f35794433e632f2a3cf\transformed\lifecycle-livedata-core-2.7.0\res
+com.yatrimitra.app-fragment-1.6.2-14 C:\Users\harsh\.gradle\caches\transforms-4\39be7f015c70d83a2ebe636a8b21e055\transformed\fragment-1.6.2\res
+com.yatrimitra.app-window-1.0.0-15 C:\Users\harsh\.gradle\caches\transforms-4\4288ca6b58a245ad165d353c60befd21\transformed\window-1.0.0\res
+com.yatrimitra.app-appcompat-resources-1.6.1-16 C:\Users\harsh\.gradle\caches\transforms-4\4291accdad609100eb48097b7b74649e\transformed\appcompat-resources-1.6.1\res
+com.yatrimitra.app-navigation-common-2.7.6-17 C:\Users\harsh\.gradle\caches\transforms-4\46b9a3f1c7a7f7ba4b9fd321f69b4c03\transformed\navigation-common-2.7.6\res
+com.yatrimitra.app-activity-ktx-1.8.0-18 C:\Users\harsh\.gradle\caches\transforms-4\47985c9eb17a8e5f6d7046885bb521b2\transformed\activity-ktx-1.8.0\res
+com.yatrimitra.app-appcompat-1.6.1-19 C:\Users\harsh\.gradle\caches\transforms-4\633e682989c4b4a5a8577f8abaf812f7\transformed\appcompat-1.6.1\res
+com.yatrimitra.app-room-ktx-2.6.1-20 C:\Users\harsh\.gradle\caches\transforms-4\66bbd5e8fb683910083e340b1a60637a\transformed\room-ktx-2.6.1\res
+com.yatrimitra.app-startup-runtime-1.1.1-21 C:\Users\harsh\.gradle\caches\transforms-4\6716eea57adda0baf0e0dd8a2af86a1d\transformed\startup-runtime-1.1.1\res
+com.yatrimitra.app-constraintlayout-2.1.4-22 C:\Users\harsh\.gradle\caches\transforms-4\67a43c8d12188773d10ece89937ba2f9\transformed\constraintlayout-2.1.4\res
+com.yatrimitra.app-emoji2-1.2.0-23 C:\Users\harsh\.gradle\caches\transforms-4\698c0fc8637d934d54469417ff2bb7e0\transformed\emoji2-1.2.0\res
+com.yatrimitra.app-lifecycle-runtime-ktx-2.7.0-24 C:\Users\harsh\.gradle\caches\transforms-4\7032779c644997291dc5f01bebd285a5\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.yatrimitra.app-firebase-messaging-23.4.1-25 C:\Users\harsh\.gradle\caches\transforms-4\73aed82e8a82d814d5620a7b4968ed7f\transformed\firebase-messaging-23.4.1\res
+com.yatrimitra.app-lifecycle-livedata-2.7.0-26 C:\Users\harsh\.gradle\caches\transforms-4\7ea162910c024e99a34b31dca03ef44c\transformed\lifecycle-livedata-2.7.0\res
+com.yatrimitra.app-slidingpanelayout-1.2.0-27 C:\Users\harsh\.gradle\caches\transforms-4\834138c20c57fa30eec06b332354fb51\transformed\slidingpanelayout-1.2.0\res
+com.yatrimitra.app-recyclerview-1.3.2-28 C:\Users\harsh\.gradle\caches\transforms-4\83c3028615447e139080e0bb4dfbdd67\transformed\recyclerview-1.3.2\res
+com.yatrimitra.app-customview-poolingcontainer-1.0.0-29 C:\Users\harsh\.gradle\caches\transforms-4\94c5aabb7bcd2939eaf2f5c07bade7b0\transformed\customview-poolingcontainer-1.0.0\res
+com.yatrimitra.app-lifecycle-viewmodel-2.7.0-30 C:\Users\harsh\.gradle\caches\transforms-4\98740cc0c1eb81056ec5895cd8cdf100\transformed\lifecycle-viewmodel-2.7.0\res
+com.yatrimitra.app-navigation-ui-ktx-2.7.6-31 C:\Users\harsh\.gradle\caches\transforms-4\9b3a288cda2845ccdeb7e2326452545d\transformed\navigation-ui-ktx-2.7.6\res
+com.yatrimitra.app-material-1.11.0-32 C:\Users\harsh\.gradle\caches\transforms-4\a134ca2dc68c1e97568d0654c2b23348\transformed\material-1.11.0\res
+com.yatrimitra.app-sqlite-framework-2.4.0-33 C:\Users\harsh\.gradle\caches\transforms-4\a6cf183c2af8e58ace752410b8c2be0f\transformed\sqlite-framework-2.4.0\res
+com.yatrimitra.app-play-services-basement-18.3.0-34 C:\Users\harsh\.gradle\caches\transforms-4\a89ab817a6a47ee06591643ec7781b2c\transformed\play-services-basement-18.3.0\res
+com.yatrimitra.app-lifecycle-process-2.7.0-35 C:\Users\harsh\.gradle\caches\transforms-4\aee47d6154d04d397ec164b030f90f9f\transformed\lifecycle-process-2.7.0\res
+com.yatrimitra.app-play-services-base-18.1.0-36 C:\Users\harsh\.gradle\caches\transforms-4\b29aed0cc01fb9652a14b9fb6a02b1ff\transformed\play-services-base-18.1.0\res
+com.yatrimitra.app-fragment-ktx-1.6.2-37 C:\Users\harsh\.gradle\caches\transforms-4\b662b46fd5608099a4feb5a8450c821a\transformed\fragment-ktx-1.6.2\res
+com.yatrimitra.app-navigation-fragment-ktx-2.7.6-38 C:\Users\harsh\.gradle\caches\transforms-4\bffd5557f42da776f8d4ad405bff8dfe\transformed\navigation-fragment-ktx-2.7.6\res
+com.yatrimitra.app-lifecycle-runtime-2.7.0-39 C:\Users\harsh\.gradle\caches\transforms-4\c00167768ac68e7c99f2168f8a1610e8\transformed\lifecycle-runtime-2.7.0\res
+com.yatrimitra.app-lifecycle-livedata-core-ktx-2.7.0-40 C:\Users\harsh\.gradle\caches\transforms-4\c296e30ade6532b51981047b5a6a078b\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.yatrimitra.app-lifecycle-livedata-ktx-2.7.0-41 C:\Users\harsh\.gradle\caches\transforms-4\cb4a6008c613d69f2f279def6ca9dd95\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.yatrimitra.app-viewpager2-1.1.0-beta02-42 C:\Users\harsh\.gradle\caches\transforms-4\d26de82e7f97b0d77d0710907fd77888\transformed\viewpager2-1.1.0-beta02\res
+com.yatrimitra.app-core-splashscreen-1.0.1-43 C:\Users\harsh\.gradle\caches\transforms-4\d2ad7d287ed63ba63e9f78a21ae0a4ff\transformed\core-splashscreen-1.0.1\res
+com.yatrimitra.app-core-1.12.0-44 C:\Users\harsh\.gradle\caches\transforms-4\d2d7160cba152329ca1e2077aa6a1404\transformed\core-1.12.0\res
+com.yatrimitra.app-emoji2-views-helper-1.2.0-45 C:\Users\harsh\.gradle\caches\transforms-4\d53d06d70e114f17dfb0dcc8a6f03acf\transformed\emoji2-views-helper-1.2.0\res
+com.yatrimitra.app-sqlite-2.4.0-46 C:\Users\harsh\.gradle\caches\transforms-4\d7368962f4a4cb85cab3d0a28b3d2dda\transformed\sqlite-2.4.0\res
+com.yatrimitra.app-lifecycle-viewmodel-savedstate-2.7.0-47 C:\Users\harsh\.gradle\caches\transforms-4\d9d25f3c463be45eac807d27962b0254\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.yatrimitra.app-drawerlayout-1.1.1-48 C:\Users\harsh\.gradle\caches\transforms-4\e96b20f0f3069fc652df935b026b0829\transformed\drawerlayout-1.1.1\res
+com.yatrimitra.app-navigation-runtime-2.7.6-49 C:\Users\harsh\.gradle\caches\transforms-4\eea9616a4a1f97083fe81a267d845269\transformed\navigation-runtime-2.7.6\res
+com.yatrimitra.app-navigation-common-ktx-2.7.6-50 C:\Users\harsh\.gradle\caches\transforms-4\f1e90201049cca640513efa2c9fb41a6\transformed\navigation-common-ktx-2.7.6\res
+com.yatrimitra.app-coordinatorlayout-1.1.0-51 C:\Users\harsh\.gradle\caches\transforms-4\f4c78a7ecd3a01e1d0ab2682ecebbb01\transformed\coordinatorlayout-1.1.0\res
+com.yatrimitra.app-lifecycle-viewmodel-ktx-2.7.0-52 C:\Users\harsh\.gradle\caches\transforms-4\f69a2add5e5df7ae1e176b7a509f4d95\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.yatrimitra.app-profileinstaller-1.3.0-53 C:\Users\harsh\.gradle\caches\transforms-4\f974a5e4fddeb3bb66b0f4e811d83aa2\transformed\profileinstaller-1.3.0\res
+com.yatrimitra.app-navigation-fragment-2.7.6-54 C:\Users\harsh\.gradle\caches\transforms-4\fade8fb5917930d3a7fc3357bdabcc12\transformed\navigation-fragment-2.7.6\res
+com.yatrimitra.app-pngs-55 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\generated\res\pngs\debug
+com.yatrimitra.app-res-56 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\generated\res\processDebugGoogleServices
+com.yatrimitra.app-resValues-57 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\generated\res\resValues\debug
+com.yatrimitra.app-packageDebugResources-58 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.yatrimitra.app-packageDebugResources-59 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.yatrimitra.app-merged_res-60 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\intermediates\merged_res\debug
+com.yatrimitra.app-debug-61 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\src\debug\res
+com.yatrimitra.app-main-62 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\src\main\res
