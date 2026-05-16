@@ -1,0 +1,6 @@
+com.yatrimitra.test.app-annotation-experimental-1.3.0-0 C:\Users\harsh\.gradle\caches\transforms-4\05b4f4c58d743c91790b28036fd3319e\transformed\annotation-experimental-1.3.0\res
+com.yatrimitra.test.app-core-1.5.0-1 C:\Users\harsh\.gradle\caches\transforms-4\171b23a711299a9b006013800e0925e9\transformed\core-1.5.0\res
+com.yatrimitra.test.app-androidTest-2 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\generated\res\resValues\androidTest\debug
+com.yatrimitra.test.app-mergeDebugAndroidTestResources-3 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.yatrimitra.test.app-mergeDebugAndroidTestResources-4 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.yatrimitra.test.app-merged_res-5 C:\Users\harsh\OneDrive\Desktop\MindMatrix\Project 84\YatriMitraFixed\app\build\intermediates\merged_res\debugAndroidTest
